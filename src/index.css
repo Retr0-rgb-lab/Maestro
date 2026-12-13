@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #05080f;
+  color: #f0f6fc;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.maestro-glass {
+  background: rgba(14, 26, 43, 0.68);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(56, 232, 255, 0.22);
+}
+
+.maestro-glass-amber {
+  background: rgba(24, 22, 18, 0.72);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 176, 32, 0.65);
+  box-shadow: 0 0 28px rgba(255, 176, 32, 0.22);
+}

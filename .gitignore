@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+target/
+*.local
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
